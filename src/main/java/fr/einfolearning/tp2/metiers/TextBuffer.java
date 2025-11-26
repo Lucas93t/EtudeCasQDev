@@ -5,11 +5,11 @@ import java.lang.StringBuffer;
 
 
 /**
- * Classe TextBuffer
- * Buffer offrant des fonctionnalités d'insertion et de destruction de sous-chaines
- * @version 2023
- */
-public class TextBuffer {
+
+
+ Classe TextBuffer
+
+ Buffer offrant des fonctionnalités d'insertion et de destruction de sous-chaines@version 2023*/public class TextBuffer {
 
     private StringBuffer sb;
 

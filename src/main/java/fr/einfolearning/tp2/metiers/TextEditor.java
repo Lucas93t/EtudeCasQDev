@@ -156,5 +156,24 @@ public class TextEditor {
     public int getYankRight() {
         return yankRight;
     }
-}
 
+    /**
+     * Copie la région entre cursor et mark dans le kill-ring (sans couper)
+     */
+    public void copyRegion() throws EmacsKillRingOverflowException {
+        if (mark == -1) {
+            return; // rien à copier
+        }
+
+        int debut = Math.min(cursor, mark);
+        int fin= Math.max(cursor, mark);
+        String texte = buffer.substr(debut, fin);
+
+        if (!texte.isEmpty()) {
+            emacsKillring.add(texte);   // ici c'est BON : on est dans TextEditor → non-static
+        }
+
+        yankMode = false;
+    }
+
+}

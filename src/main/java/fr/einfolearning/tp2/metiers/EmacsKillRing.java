@@ -6,13 +6,11 @@ import java.util.LinkedList;
 import java.nio.BufferOverflowException;
 
 /**
- * Classe EmacsKillRing
- * File circulaire "Killring" offrant un mécanisme qu'utilise emacs pour sauvegarder les blocks de textes qui
- * ont été coupés dans un texte
- *
- * @version 2023
- */
-public class EmacsKillRing {
+
+
+ Classe EmacsKillRing
+
+ File circulaire "Killring" offrant un mécanisme qu'utilise emacs pour sauvegarder les blocks de textes quiont été coupés dans un texte*@version 2023*/public class EmacsKillRing {
 
     private LinkedList<String> block;
     private int entry;

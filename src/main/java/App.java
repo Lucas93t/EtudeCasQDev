@@ -3,10 +3,7 @@
 //
 ////////////////////////////////////////////////////////////////
 
-import fr.einfolearning.tp2.metiers.EmacsKillRing;
-import fr.einfolearning.tp2.metiers.TextBuffer;
 import fr.einfolearning.tp2.metiers.TextEditor;
-import fr.einfolearning.tp2.metiers.exceptions.EmacsKillRingOverflowException;
 
 public class App {
 
